@@ -1,8 +1,9 @@
 # usual loop
-| commit, hash | duration, sec | iterations, op | max number, hunters | avg number, hunters |
-| --- | --- | --- | --- | --- |
-| | 28 | 66 | 2350407 | 552470 |
+| duration, sec | iterations, op | max number, hunters | avg number, hunters |
+| --- | --- | --- | --- |
+| 28 | 66 | 2350407 | 552470 |
 
+## commit 5746b7d
 * goos: linux
 * goarch: amd64
 * cpu: Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz

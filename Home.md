@@ -10,4 +10,10 @@
 
 | BenchmarkGetResult| op | ns/op | B/op | allocs/op |
 | --- | --- | --- | --- | --- |
-|8| 1 | 27920486565 | 85231220584  | 255243056  |		
+|8| 1 | 27920486565 | 85231220584  | 255243056  |
+
+## commit 1b6869f
+| interval, sec | Alloc, GiB | TotalAlloc, GiB | Sys, GiB | NumGC |
+| --- | --- | --- | --- | --- |
+| 21 | 4 | 50 | 7 | 77 |
+| last | 0 | 79 | 7 | 105 |

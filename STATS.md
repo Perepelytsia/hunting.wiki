@@ -45,3 +45,8 @@ signal: killed
 | --- | --- | --- | --- | --- |
 | 15 | 3 | 34 | 13 | 9731 |
 | last | 0 | 90 | 13 | 25362 |
+
+## golds 316 commit 73fefd8
+| runtime.allocm | runtime.malg | runtime.acquireSudog | runtime.gcBgMarkWorker |
+| --- | --- | --- | --- |
+| 2050 kB | 512.20 kB | 512.20 kB | 512.20 kB |

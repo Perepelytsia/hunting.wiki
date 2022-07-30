@@ -3,7 +3,7 @@
 | --- | --- | --- | --- |
 | 28 | 66 | 2350407 | 552470 |
 
-## commit 5746b7d
+## golds 316 commit 5746b7d
 * goos: linux
 * goarch: amd64
 * cpu: Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
@@ -12,13 +12,13 @@
 | --- | --- | --- | --- | --- |
 |8| 1 | 27920486565 | 85231220584  | 255243056  |
 
-## commit 1b6869f
+## golds 316 commit 1b6869f
 | interval, sec | Alloc, GiB | TotalAlloc, GiB | Sys, GiB | NumGC |
 | --- | --- | --- | --- | --- |
 | 21 | 4 | 50 | 7 | 77 |
 | last | 0 | 79 | 7 | 105 |
 
-## commit a26b821
+## golds 316 commit a26b821
 | (*hunter).addPath | (*manager).iteration | (*manager).cloneHunters | (*manager).proccess |
 | --- | --- | --- | --- |
 | 2989.01 MB | 195.01 MB | 41.51 MB | 0 MB |

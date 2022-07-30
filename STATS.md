@@ -26,4 +26,7 @@
 ## commit d07b8b4
 signal: killed
 
-# usual loop + continue
+# usual loop + optimization 1
+| duration, sec | iterations, op | max number, hunters | avg number, hunters |
+| --- | --- | --- | --- |
+| 35 | 36463051 | 32 | 18 |

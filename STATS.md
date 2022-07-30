@@ -12,7 +12,7 @@
 | --- | --- | --- | --- | --- |
 |8| 1 | 28 | 85  | 255 |
 
-## golds 316 commit 1b6869f
+## golds 316 commit ada3c4a
 | interval, sec | Alloc, GiB | TotalAlloc, GiB | Sys, GiB | NumGC |
 | --- | --- | --- | --- | --- |
 | 21 | 4 | 50 | 7 | 77 |

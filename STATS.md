@@ -30,3 +30,12 @@ signal: killed
 | duration, sec | iterations, op | max number, hunters | avg number, hunters |
 | --- | --- | --- | --- |
 | 35 | 36463051 | 32 | 18 |
+
+## golds 316 commit 5746b7d
+* goos: linux
+* goarch: amd64
+* cpu: Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+
+| BenchmarkGetResult| op | ns/op | B/op | allocs/op |
+| --- | --- | --- | --- | --- |
+|8| 1 | 38820601541 | 96737191848  | 280821567  |

@@ -25,3 +25,5 @@
 
 ## commit d07b8b4
 signal: killed
+
+# usual loop + continue

@@ -39,3 +39,9 @@ signal: killed
 | BenchmarkGetResult| op | s/op | GB/op | mln allocs/op |
 | --- | --- | --- | --- | --- |
 |8| 1 | 39 | 97  | 281  |
+
+## golds 316 commit 3f8baa3
+| interval, sec | Alloc, MiB | TotalAlloc, GiB | Sys, MiB | NumGC |
+| --- | --- | --- | --- | --- |
+| 15 | 3 | 34 | 13 | 9731 |
+| last | 0 | 90 | 13 | 25362 |

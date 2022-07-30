@@ -8,9 +8,9 @@
 * goarch: amd64
 * cpu: Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
 
-| BenchmarkGetResult| op | ns/op | B/op | allocs/op |
+| BenchmarkGetResult| op | s/op | GB/op | mln allocs/op |
 | --- | --- | --- | --- | --- |
-|8| 1 | 27920486565 | 85231220584  | 255243056  |
+|8| 1 | 28 | 85  | 255 |
 
 ## golds 316 commit 1b6869f
 | interval, sec | Alloc, GiB | TotalAlloc, GiB | Sys, GiB | NumGC |
@@ -36,6 +36,6 @@ signal: killed
 * goarch: amd64
 * cpu: Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
 
-| BenchmarkGetResult| op | ns/op | B/op | allocs/op |
+| BenchmarkGetResult| op | s/op | GB/op | mln allocs/op |
 | --- | --- | --- | --- | --- |
-|8| 1 | 38820601541 | 96737191848  | 280821567  |
+|8| 1 | 39 | 97  | 281  |
